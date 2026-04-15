@@ -1,1 +1,1 @@
-eliminar proveedor
+eliminar tabla cliente
