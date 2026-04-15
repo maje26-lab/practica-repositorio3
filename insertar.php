@@ -1,1 +1,1 @@
-insertar tabla proveedor
+insertar tabla cliente
