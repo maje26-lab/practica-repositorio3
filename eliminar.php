@@ -1,1 +1,1 @@
-eliminar
+eliminar proveedor
