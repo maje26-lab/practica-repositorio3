@@ -1,1 +1,1 @@
-actualizar tabla proveedor
+actualizar tabla cliente
