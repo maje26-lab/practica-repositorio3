@@ -1,1 +1,1 @@
-insertar tabla categoria
+insertar tabla proveedor
